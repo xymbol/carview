@@ -1,0 +1,6 @@
+build/
+__pycache__/
+*.pyc
+# Recorded drives and logs
+*.jsonl
+*.log

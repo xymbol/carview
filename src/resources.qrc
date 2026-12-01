@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="CarModel.qml">CarModel.qml</file>
+        <file alias="grid-day.png">grid-day.png</file>
+        <file alias="grid-night.png">grid-night.png</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+    </qresource>
+</RCC>

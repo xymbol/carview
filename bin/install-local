@@ -1,0 +1,11 @@
+#!/bin/sh
+# Adds carview to the app launcher for this user, running the build in this folder; no package.
+set -eu
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+APPS="${XDG_DATA_HOME:-$HOME/.local/share}/applications"
+ICONS="${XDG_DATA_HOME:-$HOME/.local/share}/icons/hicolor/scalable/apps"
+mkdir -p "$APPS" "$ICONS"
+cp "$ROOT/pkgbuild/carview.svg" "$ICONS/carview.svg"
+sed "s|^Exec=carview|Exec=$ROOT/build/carview|" "$ROOT/pkgbuild/carview.desktop" >"$APPS/carview.desktop"
+update-desktop-database "$APPS" 2>/dev/null || true
+echo "Installed $APPS/carview.desktop"

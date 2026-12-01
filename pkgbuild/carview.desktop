@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Carview
+Comment=The car seen from behind, heading-up, on the car screen
+Exec=carview
+Icon=carview
+Categories=Utility;
+Terminal=false
+StartupWMClass=carview
